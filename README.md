@@ -2,7 +2,7 @@
 
 🎓 Estudiante de Licenciatura en Sistemas
 Apasionada por el aprendizaje constante.  
-Actualmente aprendiendo **CodeIgniter 4**, **POO en Java** y **Diseño Orientado a Aspectos**.  
+Actualmente aprendiendo **CodeIgniter 4**, **POO en Java** 
 Me interesa crear proyectos que mezclen **tecnología** y **creatividad**.
 
 ---
